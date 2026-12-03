@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website của Nguyễn Khang</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:30px 16px;background:#eee;font-family:Arial,Helvetica,sans-serif;color:#111;line-height:1.6}
+.container{max-width:860px;margin:0 auto;background:#fff;padding:30px 28px 22px;border-radius:17px;box-shadow:0 5px 20px #0002}
+nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.tab{background:#222;color:white;border:0;border-radius:9px;padding:10px 19px;font-size:14px;cursor:pointer}
+.tab:hover{background:#444}
+.tab[aria-selected="true"]{background:#087f8c;outline:2px solid #087f8c;outline-offset:2px}
+.panel[hidden]{display:none}
+h1{font-size:34px;line-height:1.25;margin:26px 0 22px}
+h2{font-size:27px;margin:8px 0 12px}
+h3{font-size:22px;margin:17px 0}
+p{font-size:17px;margin:12px 0 20px}
+footer{text-align:center;color:#666;font-size:16px;margin-top:26px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:20px}
+.card{border:1px solid #ddd;border-radius:12px;padding:17px;background:#fafafa}
+.card h3{font-size:18px;margin:0 0 8px}
+.card p{font-size:15px;margin:0}
+.resource{padding:15px 0;border-bottom:1px solid #ddd}
+.resource:last-child{border:0}
+a{color:#087f8c}
+.note{color:#555;font-size:14px}
+@media(max-width:600px){body{padding:12px 8px}.container{padding:20px 17px}h1{font-size:27px}.tab{flex:1;padding:10px 8px}}
+</style>
+</head>
+<body>
+<div class="container">
+  <nav role="tablist" aria-label="Menu website">
+    <button class="tab" id="tab-home" role="tab" aria-selected="true" aria-controls="home" tabindex="0">Trang chủ</button>
+    <button class="tab" id="tab-study" role="tab" aria-selected="false" aria-controls="study" tabindex="-1">Góc học tập</button>
+    <button class="tab" id="tab-library" role="tab" aria-selected="false" aria-controls="library" tabindex="-1">Thư viện</button>
+    <button class="tab" id="tab-docs" role="tab" aria-selected="false" aria-controls="docs" tabindex="-1">Tài liệu</button>
+    <button class="tab" id="tab-community" role="tab" aria-selected="false" aria-controls="community" tabindex="-1">Cộng đồng</button>
+  </nav>
+
+  <main>
+    <section class="panel" id="home" role="tabpanel" aria-labelledby="tab-home" tabindex="0">
+      <h1>Xin chào! Mình là Nguyễn Khang 👋</h1>
+      <p>Mình là Nguyễn Khang, hiện đang là học sinh lớp 10A2. Mình là người yêu thích công nghệ và luôn muốn khám phá những điều mới.</p>
+      <h2>Sở thích</h2>
+      <p>đá bóng,chơi game,tìm hiểu về công nghệ,....</p>
+      <h2>Mục tiêu</h2>
+      <p>Mình muốn học lập trình, phát triển kỹ năng và tạo ra những sản phẩm thú vị.</p>
+      <p>Cảm ơn bạn đã ghé thăm website của mình!</p>
+    </section>
+
+    <section class="panel" id="study" role="tabpanel" aria-labelledby="tab-study" tabindex="0" hidden>
+      <h2>Góc học tập 📚</h2>
+      <p>Đây là nơi mình tổng hợp những môn học và kiến thức muốn tìm hiểu.</p>
+      <div class="cards">
+        <article class="card"><h3>📐 Toán học</h3><p>Ôn tập kiến thức, công thức và luyện giải bài tập.</p></article>
+        <article class="card"><h3>🧪 Khoa học</h3><p>Tìm hiểu kiến thức Vật lí, Hóa học và các hiện tượng tự nhiên.</p></article>
+        <article class="card"><h3>🌐 Tiếng Anh</h3><p>Rèn luyện từ vựng, ngữ pháp và kỹ năng giao tiếp.</p></article>
+        <article class="card"><h3>💻 Tin học</h3><p>Học lập trình, thiết kế website và khám phá công nghệ.</p></article>
+      </div>
+      <h3>Mục tiêu học tập</h3>
+      <p>Chủ động học hỏi mỗi ngày, hoàn thành bài tập và cải thiện những kỹ năng còn thiếu.</p>
+    </section>
+
+    <section class="panel" id="library" role="tabpanel" aria-labelledby="tab-library" tabindex="0" hidden>
+      <h2>Thư viện 🖼️</h2>
+      <p>Nơi lưu giữ những hình ảnh, khoảnh khắc và nội dung mà mình yêu thích.</p>
+      <div class="cards">
+        <article class="card"><h3>⚽ Bóng đá</h3><p>Hình ảnh các trận đấu, đội bóng và cầu thủ mình yêu thích.</p></article>
+        <article class="card"><h3>🎮 Game</h3><p>Những trò chơi và khoảnh khắc giải trí đáng nhớ.</p></article>
+        <article class="card"><h3>💡 Công nghệ</h3><p>Hình ảnh về máy tính, phần mềm và những phát minh thú vị.</p></article>
+      </div>
+      <p class="note">Có thể bổ sung ảnh cá nhân vào các mục này khi có hình ảnh muốn chia sẻ.</p>
+    </section>
+
+    <section class="panel" id="docs" role="tabpanel" aria-labelledby="tab-docs" tabindex="0" hidden>
+      <h2>Tài liệu 📁</h2>
+      <p>Khu vực lưu trữ tài liệu học tập và các trang web tham khảo.</p>
+      <div class="resource"><strong>📘 Tài liệu học tập</strong><p class="note">Lưu bài ghi, đề cương và nội dung ôn tập các môn học.</p></div>
+      <div class="resource"><strong>📄 Tài liệu PDF</strong><p class="note">Có thể thêm file PDF vào cùng thư mục website và đặt liên kết mở file tại đây.</p></div>
+      <div class="resource"><strong>🌐 Trang web tham khảo</strong><p><a href="https://www.google.com/" target="_blank" rel="noopener noreferrer">Tìm kiếm tài liệu trên Google</a></p></div>
+    </section>
+    <section class="panel" id="community" role="tabpanel" aria-labelledby="tab-community" tabindex="0" hidden>
+      <h2>Cộng đồng 🌱</h2>
+      <p><strong>Cùng nhau xây dựng môi trường xanh, sạch, đẹp!</strong></p>
+      <p>Ô nhiễm môi trường đang là một vấn đề đáng lo ngại trong cuộc sống hiện nay. Tình trạng xả rác bừa bãi, khói bụi và chất thải gây ảnh hưởng nghiêm trọng đến không khí, nguồn nước, đất đai và sức khỏe con người. Nếu không được quan tâm và khắc phục, ô nhiễm môi trường sẽ ngày càng trở nên nghiêm trọng, ảnh hưởng đến cuộc sống của chúng ta và các thế hệ tương lai.</p>
+      <p>Thông qua bài truyền thông này, mình mong muốn giúp các bạn hiểu rõ hơn về tác hại của ô nhiễm môi trường, từ đó nâng cao ý thức bảo vệ môi trường. Mỗi người hãy bắt đầu từ những hành động nhỏ như không xả rác bừa bãi, bỏ rác đúng nơi quy định và giữ gìn vệ sinh chung.</p>
+      <div class="resource"><strong>Thông điệp 💚</strong><p>Hãy chung tay bảo vệ môi trường vì một cuộc sống xanh, sạch, đẹp!</p></div>
+    </section>
+  </main>
+  <footer>© 2026 - Website cá nhân của Nguyễn Khang</footer>
+</div>
+<script>
+const tabs=[...document.querySelectorAll('[role="tab"]')];
+function showTab(tab,focus=false){
+  tabs.forEach(t=>{
+    const active=t===tab;
+    t.setAttribute('aria-selected',String(active));
+    t.tabIndex=active?0:-1;
+    document.getElementById(t.getAttribute('aria-controls')).hidden=!active;
+  });
+  if(focus)tab.focus();
+}
+tabs.forEach((tab,index)=>{
+  tab.addEventListener('click',()=>showTab(tab));
+  tab.addEventListener('keydown',e=>{
+    let next=index;
+    if(e.key==='ArrowRight'||e.key==='ArrowDown')next=(index+1)%tabs.length;
+    else if(e.key==='ArrowLeft'||e.key==='ArrowUp')next=(index-1+tabs.length)%tabs.length;
+    else if(e.key==='Home')next=0;
+    else if(e.key==='End')next=tabs.length-1;
+    else return;
+    e.preventDefault();showTab(tabs[next],true);
+  });
+});
+</script>
+</body>
+</html>
